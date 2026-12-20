@@ -644,3 +644,4 @@ license text and each font's copyright notice.
 ## World generation
 
 See the [world generation roadmap](WORLD_GENERATION.md) for progress and planned phases.
+Deployment update
